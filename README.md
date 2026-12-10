@@ -128,7 +128,7 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mmdpuff/mmdpuff/output/github-snake.svg" />
     <img alt="Animated snake eating GitHub contributions" src="https://raw.githubusercontent.com/mmdpuff/mmdpuff/output/github-snake-dark.svg" width="100%" />
   </picture>
-  <sub>Generated automatically using GitHub Actions. Run the workflow once after uploading these files.</sub>
+  <sub>You don't need another idea. You need to hit Release.🚀</sub>
 </div>
 
 <br/>
